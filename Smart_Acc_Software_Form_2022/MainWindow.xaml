@@ -1,0 +1,123 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core" 
+        x:Class="Smart_Acc_Software_Form_2022.MainWindow"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" FlowDirection="RightToLeft" BorderBrush="#FF18223A" FontFamily="Dexef ERP" WindowStyle="SingleBorderWindow">
+
+    <Grid Height="434" Width="800" d:IsLocked="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20*"/>
+            <RowDefinition Height="197*"/>
+        </Grid.RowDefinitions>
+
+        <Menu Height="Auto" Margin="0,0,0,2" FontFamily="Dexef ERP" >
+
+            <!-- ملف -->
+            <MenuItem Template="{StaticResource MenuOnline}" Header="ملف" Icon="smart_icons/menu_24px.png" FontSize="14">
+
+                <MenuItem Header="بيانات الشركة" Icon="smart_icons/company_info.png" Template="{StaticResource Sub}"/>
+                <Separator Template="{StaticResource Sep}"/>
+                <!-- -->
+                <MenuItem Header="قاعدة البيانات" Icon="smart_icons/database_administrator_16px.png" Template="{StaticResource Sub}">
+
+                    <MenuItem Header="حفظ نسخة احتياطية" Icon="smart_icons/favorite_database_16px.png" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="إسترجاع نسخة احتياطية" Icon="smart_icons/database_import_16px.png" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="الحفظ التلفائي لقاعدة البيانات" Icon="smart_icons/database_backup_16px.png" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="محو محتويات البرنامج" Icon="smart_icons/remove_data_16px.png" Template="{StaticResource Sub}"/>
+
+                </MenuItem>
+                <Separator Template="{StaticResource Sep}"/>
+                <!-- -->
+                <MenuItem Header="الشركات" Icon="smart_icons/" Template="{StaticResource Sub}">
+
+                    <MenuItem Header="إضافة شركة" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="فتح شركة" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="حذف شركة" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+
+                </MenuItem>
+                <Separator Template="{StaticResource Sep}"/>
+                <!-- -->
+                <MenuItem Header="الفروع" Icon="smart_icons/" Template="{StaticResource Sub}">
+
+                    <MenuItem Header="إضافة فرع" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="مراجعة الفروع" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+
+                </MenuItem>
+                <Separator Template="{StaticResource Sep}"/>
+                <MenuItem Header="الخصائص" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                <Separator Template="{StaticResource Sep}"/>
+                <MenuItem Header="إعدادات الجهاز الحالي" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                <Separator Template="{StaticResource Sep}"/>
+                <!-- -->
+                <MenuItem Header="استيراد من إكسل" Icon="smart_icons/" Template="{StaticResource Sub}">
+
+                    <MenuItem Header="استيراد الاصناف" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="استيراد العملاء" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                    <Separator Template="{StaticResource Sep}"/>
+                    <MenuItem Header="استيراد الموردين" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+
+                </MenuItem>
+                <Separator Template="{StaticResource Sep}"/>
+                <MenuItem Header="شريط الاخبار" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+                <Separator Template="{StaticResource Sep}"/>
+                <MenuItem Header="خروج" Icon="smart_icons/" Template="{StaticResource Sub}"/>
+
+            </MenuItem>
+            <!-- -->
+            <MenuItem Template="{StaticResource MenuOnline}" Header="الفهرس" Icon="smart_icons/descendin_24px.png" FontSize="14">
+
+            </MenuItem>
+            <MenuItem Header="المبيعات" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="المشتريات" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="المخازن" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="الحسابات" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="العملاء والموردين" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="الموطفين" Template="{StaticResource Top}"></MenuItem>
+            <MenuItem Header="التقارير" Template="{StaticResource Top}"></MenuItem>
+
+
+        </Menu>
+
+
+        <!--
+        <Grid.RowDefinitions>
+            <RowDefinition Height="18*"/>
+            <RowDefinition Height="199*"/>
+        </Grid.RowDefinitions>
+        <dxb:MainMenuControl Foreground="White" Padding="10,5,10,5" FontWeight="Black" Height="31" Width="Auto" UseLayoutRounding="True" Margin="0,0,0,5" VerticalAlignment="Bottom" BarItemDisplayMode="ContentAndGlyph" d:IsHidden="True" d:IsLocked="True">
+            <dxb:MainMenuControl.Background>
+                <SolidColorBrush Color="{DynamicResource lo}"/>
+            </dxb:MainMenuControl.Background>
+
+            <dxb:BarSubItem Content="الفهرس" AllowGlyphTheming="True" BarItemDisplayMode="ContentAndGlyph" CornerRadius="5,5,5,5" Focusable="True" Margin="0,0,0,0" Glyph="{dx:DXImage SvgImages/Dashboards/ChartPoint.svg}" />
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="المبيعات" BarItemDisplayMode="ContentAndGlyph">
+                <dxb:BarButtonItem Content="BarButtonItem"/>
+                <dxb:BarButtonItem Content="BarButtonItem"/>
+            </dxb:BarSubItem>
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="المشتريات"/>
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="المخازن"/>
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="الحسابات"/>
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="العملاء والموردين"/>
+            <dxb:BarItemSeparator Content="BarItemSeparator"/>
+            <dxb:BarSubItem Content="التقارير"/>
+            <dxb:BarSplitButtonItem Content="BarSplitButtonItem"/>
+        </dxb:MainMenuControl>
+        -->
+    </Grid>
+</Window>

@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smart_Acc_Software_Database_2022", "Smart_Acc_Software_Database_2022\Smart_Acc_Software_Database_2022.csproj", "{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smart_Acc_Software_Form_2022", "Smart_Acc_Software_Form_2022\Smart_Acc_Software_Form_2022.csproj", "{15123474-CBA2-453C-A919-ED979A87826F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Debug|x86.ActiveCfg = Debug|x86
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Debug|x86.Build.0 = Debug|x86
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Release|x86.ActiveCfg = Release|x86
+		{CFBF04F9-FC6C-4B5E-A489-8E4160CD00BC}.Release|x86.Build.0 = Release|x86
+		{15123474-CBA2-453C-A919-ED979A87826F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15123474-CBA2-453C-A919-ED979A87826F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15123474-CBA2-453C-A919-ED979A87826F}.Debug|x86.ActiveCfg = Debug|x86
+		{15123474-CBA2-453C-A919-ED979A87826F}.Debug|x86.Build.0 = Debug|x86
+		{15123474-CBA2-453C-A919-ED979A87826F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15123474-CBA2-453C-A919-ED979A87826F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15123474-CBA2-453C-A919-ED979A87826F}.Release|x86.ActiveCfg = Release|x86
+		{15123474-CBA2-453C-A919-ED979A87826F}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3A84C17-59A1-4DC9-AA50-B1961A10B245}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,21 @@
+﻿<Window x:Class="Smart_Acc_Software_Form_2022.Test"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        xmlns:cefSharp="clr-namespace:CefSharp.Wpf;assembly=CefSharp.Wpf"
+        Title="Test" Height="600" Width="800">
+    <Grid>
+        <TabControl x:Name="tabControl">
+            <TabControl.ContentTemplate>
+                <DataTemplate>
+                    <cefSharp:ChromiumWebBrowser Address="{Binding Url}" />
+                </DataTemplate>
+            </TabControl.ContentTemplate>
+        </TabControl>
+            
+
+
+    </Grid>
+</Window>

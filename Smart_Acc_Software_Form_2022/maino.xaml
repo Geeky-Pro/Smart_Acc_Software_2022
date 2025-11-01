@@ -1,0 +1,47 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Smart_Acc_Software_Form_2022"
+        xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core" xmlns:Data_Form="clr-namespace:Smart_Acc_Software_Form_2022.Data_Form" xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls" xmlns:syncfusion="http://schemas.syncfusion.com/wpf" x:Class="Smart_Acc_Software_Form_2022.Maino"
+        mc:Ignorable="d"
+        Title="Maino" Height="450" Width="800" FontFamily="Dexef ERP" FlowDirection="RightToLeft">
+    <TabControl x:Name="tabControl" Margin="10" SelectionChanged="tabControl_SelectionChanged" Background="#282828" Foreground="White" BorderThickness="0" TabStripPlacement="Top">
+        <TabControl.Resources>
+            <Style TargetType="{x:Type TabItem}">
+                <Setter Property="HeaderTemplate">
+                    <Setter.Value>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Rectangle Grid.Column="1" Width="10" Height="10" Fill="White" Margin="5"/>
+                                <TextBlock Grid.Column="2" Text="{Binding RelativeSource={RelativeSource Mode=TemplatedParent}, Path=Header}" Margin="5"/>
+                                <Button Grid.Column="3" Name="PART_Close" Content="&#xE10A;" FontFamily="Segoe MDL2 Assets" Background="Transparent" BorderThickness="0" Margin="5"/>
+                            </Grid>
+                            <DataTemplate.Triggers>
+                                <!--<Trigger Property="IsSelected" Value="True">
+                                    <Setter TargetName="PART_Close" Property="Foreground" Value="White"/>
+                                </Trigger>-->
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <!--<Setter Property="Foreground" Value="White"/>-->
+                                    <Setter Property="Cursor" Value="Hand"/>
+                                </Trigger>
+                            </DataTemplate.Triggers>
+                        </DataTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </TabControl.Resources>
+        <TabItem Header="Tab 1"/>
+        <TabItem Header="Tab 2"/>
+        <TabItem Header="Tab 3"/>
+    </TabControl>
+
+
+</Window>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f3ca90e87ae84602bf97e3b53ded1f01" Name="Diagram1">
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bank_Acount_TBL" Width="1.5" PointX="11.25" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bank_TBL" Width="1.5" PointX="9" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bill_IN_TBL" Width="1.5" PointX="13.5" PointY="25.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bill_IN_Transaction_TBL" Width="1.5" PointX="11.25" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bill_OUT_TBL" Width="1.5" PointX="13.5" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bill_OUT_Transaction_TBL" Width="1.5" PointX="8.25" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bill_Type_TBL" Width="1.5" PointX="11.25" PointY="22.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Delete_Item_TBL" Width="1.5" PointX="5.25" PointY="33.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Delete_TBL" Width="1.5" PointX="3" PointY="24.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Entry_Item_TBL" Width="1.5" PointX="8.25" PointY="35.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Entry_TBL" Width="1.5" PointX="6" PointY="16.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Out_Item_TBL" Width="1.5" PointX="8.25" PointY="30.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Out_TBL" Width="1.5" PointX="6" PointY="28.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Bonds_Type_TBL" Width="1.5" PointX="3.75" PointY="28.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Boxes_TBL" Width="1.5" PointX="0.75" PointY="31.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Branch_TBL" Width="1.5" PointX="3.75" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Cash_Account_TBL" Width="1.5" PointX="8.25" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Cash_Transaction_TBL" Width="1.5" PointX="13.5" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Company_Info_TBL" Width="1.5" PointX="1.5" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Currency_Bank_TBL" Width="1.5" PointX="8.25" PointY="21.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Currency_TBL" Width="1.5" PointX="6" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Customer_Account_TBL" Width="1.5" PointX="8.75" PointY="68.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Customer_TBL" Width="1.5" PointX="1.5" PointY="57.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Employee_Account_TBL" Width="1.5" PointX="8.25" PointY="11.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Employee_Salary_TBL" Width="1.5" PointX="0.75" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Employee_TBL" Width="1.5" PointX="6" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Expeneses_Account_TBL" Width="1.5" PointX="20.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Expeneses_TBL" Width="1.5" PointX="18" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Expeneses_Type_TBL" Width="1.5" PointX="15.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Back_TBL" Width="1.5" PointX="6" PointY="68.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Back_Trans_TBL" Width="1.5" PointX="11.25" PointY="33" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Bonas_TBL" Width="1.5" PointX="5.25" PointY="56.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Item_Back_TBL" Width="1.5" PointX="8.25" PointY="55.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Item_TBL" Width="1.5" PointX="5.25" PointY="61.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_TBL" Width="1.5" PointX="3.75" PointY="14.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Trans_TBL" Width="1.5" PointX="11.25" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Pay_Type_TBL" Width="1.5" PointX="1.5" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Sales_Back_TBL" Width="1.5" PointX="3" PointY="50.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Sales_Item_Back_TBL" Width="1.5" PointX="5.25" PointY="49.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Sales_Item_TBL" Width="1.5" PointX="8.25" PointY="61.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Sales_Trans_TBL" Width="1.5" PointX="11.25" PointY="27.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Salse_Back_Trans_TBL" Width="1.5" PointX="14.25" PointY="31.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Salse_Bonas_TBL" Width="1.5" PointX="8.25" PointY="50.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Salse_TBL" Width="1.5" PointX="0.75" PointY="50.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Invoice_Type_TBL" Width="1.5" PointX="1.5" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Barcode_TBL" Width="1.5" PointX="5.25" PointY="44.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Category_TBL" Width="1.5" PointX="1.5" PointY="43.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Detiles_TBL" Width="1.5" PointX="5.25" PointY="40.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Picture_TBL" Width="1.5" PointX="5.25" PointY="37.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Store_TBL" Width="1.5" PointX="8.25" PointY="40.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_SubCategory_TBL" Width="1.5" PointX="0.75" PointY="39.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Item_Type_TBL" Width="1.5" PointX="0.75" PointY="47.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Items_TBL" Width="1.5" PointX="3" PointY="32.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Local_Account_TBL" Width="1.5" PointX="11.25" PointY="45" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Local_Account_Type_TBL" Width="1.5" PointX="9" PointY="45.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Main_Cash_TBL" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Store_Branch_TBL" Width="1.5" PointX="6" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Store_Entry_Transaction_TBL" Width="1.5" PointX="6" PointY="79.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Store_Out_Transaction_TBL" Width="1.5" PointX="6" PointY="83.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Stores_TBL" Width="1.5" PointX="3.75" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Tax_TBL" Width="1.5" PointX="15.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Tax_Transaction_TBL" Width="1.5" PointX="18" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Trade_Type_TBL" Width="1.5" PointX="6.5" PointY="76.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Unit_Size_TBL" Width="1.5" PointX="0.75" PointY="34.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Unit_Type_TBL" Width="1.5" PointX="3" PointY="78.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Vendor_Account_TBL" Width="1.5" PointX="8.75" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="SMART_ACC_DB_2022Model.Vendor_TBL" Width="1.5" PointX="1.5" PointY="19.25" IsExpanded="true" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bank_Acount_TBL_Banke_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bank_Acount_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bank_Acount_TBL_Main_Cash_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_TBL_Bank_Acount_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_TBL_Bank_Acount_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Cash_Transaction_TBL_Bank_Acount_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Currency_Bank_TBL_Bank_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_TBL_Bill_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_TBL_Cash_Account_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_TBL_Invoice_Salse_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_TBL_Local_Account_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_Transaction_TBL_Bill_IN_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_Transaction_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_IN_Transaction_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_TBL_Bill_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_TBL_Cash_Account_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_TBL_Local_Account_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_Transaction_TBL_Bill_OUT_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_Transaction_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bill_OUT_Transaction_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Delete_Item_TBL_Bonds_Delete_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Delete_Item_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Delete_TBL_Bonds_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Entry_Item_TBL_Bonds_Entry_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Entry_Item_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Entry_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Out_Item_TBL_Bonds_Out_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Out_Item_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Bonds_Out_TBL_Bonds_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Store_Entry_Transaction_TBL_Bonds_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Store_Out_Transaction_TBL_Bonds_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Items_TBL_Boxes_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Branch_TBL_Company_Info_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Currency_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Employee_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_Trans_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Trans_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Transaction_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Back_Trans_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Main_Cash_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Store_Branch_TBL_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Cash_Account_TBL_Main_Cash_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Cash_Transaction_TBL_Cash_Account_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Cash_Transaction_TBL_Main_Cash_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Currency_Bank_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_Trans_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Trans_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Transaction_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Back_Trans_TBL_Currency_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Customer_Account_TBL_Customer_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Customer_Account_TBL_Rat_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Transaction_TBL_Customer_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Back_Trans_TBL_Customer_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_TBL_Customer_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Employee_Account_TBL_Employee_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Expeneses_Account_TBL_Expeneses_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Expeneses_TBL_Eexpenses_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_TBL_Invoice_Pay_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_TBL_Invoice_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_Trans_TBL_Invoice_Pay_Back_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_Back_TBL_Invoice_Pay_Back_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Back_Trans_TBL_Vendor_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Bonas_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Bonas_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Bonas_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Bonas_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_Back_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_Back_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_Back_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Item_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_TBL_Invoice_Pay_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_TBL_Invoice_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_TBL_Vendor_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Trans_TBL_Invoice_Pay_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Pay_Trans_TBL_Vendor_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Back_TBL_Invoice_Pay_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_TBL_Invoice_Pay_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Back_TBL_Invoice_Salse_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Back_TBL_Invoice_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_Back_TBL_Invoice_Sales_Item_Back_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Back_Trans_TBL_Invoice_Sales_Back_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_Back_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_Back_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_Back_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_TBL_Invoice_Salse_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Item_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Sales_Transaction_TBL_Invoice_Salse_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Bonas_TBL_Invoice_Salse_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Bonas_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Bonas_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_Bonas_TBL_Unit_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Invoice_Salse_TBL_Invoice_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_Barcode_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_SubCategory_TBL_Item_Category_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_Detiles_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_Picture_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_Store_TBL_Items_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Item_Store_TBL_Store_Branch_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Items_TBL_Item_SubCategory_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Items_TBL_Item_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Items_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Local_Account_TBL_Local_Account_Type_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Store_Branch_TBL_Stores_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Tax_Transaction_TBL_Tax_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Vendor_Account_TBL_Rat_Type_TBL1" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Unit_Type_TBL_Unit_Size_TBL" ManuallyRouted="false" />
+        <AssociationConnector Association="SMART_ACC_DB_2022Model.FK_Vendor_Account_TBL_Vendor_TBL" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
